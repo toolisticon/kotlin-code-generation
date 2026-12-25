@@ -24,10 +24,10 @@ jobs:
         run: echo ${{ github.ref }}
 
       # Setup JDK and Maven
-      - name: Set up JDK 17
+      - name: Set up JDK
         uses: actions/setup-java@v6
         with:
-          java-version: 17
+          java-version-file: .java-version
           distribution: zulu
           cache: maven
           server-id: central
