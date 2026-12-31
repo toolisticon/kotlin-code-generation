@@ -81,8 +81,8 @@
         <executions>
           <execution>
             <id>integration-tests</id>
+            <!-- The parent supplies the integration-test goal for this execution. -->
             <goals>
-              <goal>integration-test</goal>
               <goal>verify</goal>
             </goals>
           </execution>
