@@ -5,13 +5,13 @@
   <parent>
     <groupId>io.toolisticon.maven.parent</groupId>
     <artifactId>maven-parent-kotlin-base</artifactId>
-    <version>2026.09.1</version>
+    <version>2026.12.1</version>
     <relativePath/>
   </parent>
 
   <groupId>io.toolisticon.kotlin.generation._</groupId>
   <artifactId>kotlin-code-generation-root</artifactId>
-  <version>0.5.2</version>
+  <version>0.6.0</version>
 
   <name>pom: kotlin-code-generation-root</name>
   <description>Root of kotlin-code-generation</description>
@@ -26,7 +26,10 @@
     <module>kotlin-code-generation-test</module>
   </modules>
 
-  <properties />
+  <properties>
+    <kotlin.compiler.apiVersion>2.3</kotlin.compiler.apiVersion>
+    <kotlin.compiler.languageVersion>2.3</kotlin.compiler.languageVersion>
+  </properties>
 
   <!-- this is the maven root, all dependencies have to be declared in the concrete modules -->
   <dependencyManagement/>

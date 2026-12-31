@@ -10,6 +10,9 @@ updates:
     cooldown:
       exclude:
         - "io.toolisticon.*"
+    ignore:
+      - dependency-name: "io.github.classgraph:classgraph"
+        versions: [">= 6"]
 
   - package-ecosystem: "github-actions"
     directory: "/"
