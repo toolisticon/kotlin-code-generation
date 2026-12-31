@@ -26,7 +26,10 @@
     <module>kotlin-code-generation-test</module>
   </modules>
 
-  <properties />
+  <properties>
+    <kotlin.compiler.apiVersion>2.3</kotlin.compiler.apiVersion>
+    <kotlin.compiler.languageVersion>2.3</kotlin.compiler.languageVersion>
+  </properties>
 
   <!-- this is the maven root, all dependencies have to be declared in the concrete modules -->
   <dependencyManagement/>
